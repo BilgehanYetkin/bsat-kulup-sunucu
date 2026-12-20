@@ -1,0 +1,4 @@
+5 Aralık: Linux ve Terminal Temelleri Atölyesi, Haşim Gürdamar Binası Lab 2
+12 Aralık: Git ve GitHub İş Akışları Semineri, Konferans Salonu
+19 Aralık: Nginx ve Web Sunucu Yönetimi Uygulaması, B Blok 204
+26 Aralık: Dönem Sonu Değerlendirme ve Proje Sunumları, B Blok 102

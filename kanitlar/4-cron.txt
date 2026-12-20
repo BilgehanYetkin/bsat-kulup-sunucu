@@ -1,0 +1,2 @@
+*/5 * * * * /home/bilgehan/kulup-sunucu/duyuru.sh
+-rwxr-xr-x 1 bilgehan bilgehan 549 Dec 20 14:36 duyuru.sh
