@@ -1,0 +1,2 @@
+drwxrwxr-x 2 bilgehan kulup 4096 Dec 20 13:49 /srv/kulup
+kulup:x:1001:bilgehan
