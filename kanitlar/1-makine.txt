@@ -1,0 +1,8 @@
+               total        used        free      shared  buff/cache   available
+Mem:           7.7Gi       1.8Gi       4.0Gi       163Mi       2.3Gi       5.9Gi
+Swap:          2.0Gi          0B       2.0Gi
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdf       1007G  1.4G  955G   1% /
+8
+lo               UNKNOWN        127.0.0.1/8 10.255.255.254/32 ::1/128 
+eth0             UP             172.26.42.26/20 fe80::215:5dff:fe9d:8fcf/64 
